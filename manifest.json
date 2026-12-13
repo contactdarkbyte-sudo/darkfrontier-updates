@@ -1,5 +1,5 @@
 {
-    "versao":  17,
+    "versao":  18,
     "base_minima":  1,
     "download_completo":  "https://github.com/contactdarkbyte-sudo/darkfrontier-updates#readme",
     "patches":  [
@@ -82,6 +82,11 @@
                         "v":  17,
                         "url":  "https://github.com/contactdarkbyte-sudo/darkfrontier-updates/releases/download/v17/patch_0017.pck",
                         "tamanho":  814752
+                    },
+                    {
+                        "v":  18,
+                        "url":  "https://github.com/contactdarkbyte-sudo/darkfrontier-updates/releases/download/v18/patch_0018.pck",
+                        "tamanho":  485488
                     }
                 ]
 }
